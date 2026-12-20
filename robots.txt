@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://scanlee-web.vercel.app/sitemap.xml
