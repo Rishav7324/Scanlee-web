@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scanlee — Offline Document Scanner &amp; PDF Toolkit</title>
+  <meta name="description" content="Scan paper into clean PDFs on Android. Automatic edge detection, on-device OCR, ID card 2-in-1, book split, PDF merge, compression, and signature. No ads.">
+  <meta name="theme-color" content="#0b6e63">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scanlee — Offline Document Scanner">
+  <meta property="og:description" content="Scan paper into clean PDFs offline. No ads, no subscriptions, no trackers.">
+  <meta property="og:image" content="assets/feature-1024x500.png">
+  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="#top" class="brand">
+        <img src="assets/icon-512.png" alt="Scanlee" width="30" height="30">
+        <span>Scanlee</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Primary">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#desk">Try tools</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="header-right">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">Theme</button>
+        <a href="https://scanlee-api.rishabhraj926442.workers.dev/scanlee.apk" download="Scanlee-latest.apk" class="cta-small">Get APK</a>
+        <button type="button" class="menu-btn" id="menuToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-layout">
+        <div class="hero-text">
+          <p class="kicker">Android 8.0+ · Version 1.7.0 · Offline-first</p>
+          <h1>Scan paper into clean PDFs, without ads or accounts.</h1>
+          <p class="intro">
+            Scanlee is a lightweight document scanner for Android. It finds page corners on cluttered tables, cleans up shadows, reads text on-device with ML Kit, and gives you merge, compression, and signature tools for free.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://scanlee-api.rishabhraj926442.workers.dev/scanlee.apk" download="Scanlee-latest.apk" class="btn-solid">Download v1.7.0 APK</a>
+            <a href="#desk" class="btn-link">Try filter lab →</a>
+          </div>
+
+          <p class="meta-line">
+            29.6 MB arm64 APK · 16 KB page aligned · English, हिन्दी, मराठी, বাংলা, اردو
+          </p>
+        </div>
+
+        <div class="hero-bench" aria-label="Interactive scan filter preview">
+          <div class="bench-mat">
+            <div class="bench-head">
+              <span>Live filter preview</span>
+              <div class="bench-tools">
+                <label class="text-action" for="photoUpload">
+                  Upload photo
+                  <input type="file" id="photoUpload" accept="image/*" hidden>
+                </label>
+                <button type="button" class="text-action" id="rotateSampleBtn">Rotate</button>
+                <button type="button" class="text-action" id="resetSampleBtn">Reset</button>
+              </div>
+            </div>
+
+            <div class="canvas-holder">
+              <canvas id="filterCanvas" width="460" height="580" aria-label="Document filter preview"></canvas>
+            </div>
+
+            <div class="bench-bar">
+              <div class="seg-group" role="group" aria-label="Filter mode">
+                <button type="button" class="seg is-active" data-filter="original">Original</button>
+                <button type="button" class="seg" data-filter="grayscale">Grayscale</button>
+                <button type="button" class="seg" data-filter="bnw">B&amp;W</button>
+                <button type="button" class="seg" data-filter="magic">Magic</button>
+              </div>
+              <button type="button" class="save-link" id="downloadProcessedBtn">Save PNG</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="wrap">
+        <div class="sec-title">
+          <h2>What it does</h2>
+          <p>Built around the tools people actually use for forms, receipts, IDs, and study notes.</p>
+        </div>
+
+        <div class="index-list">
+          <div class="index-row">
+            <span class="index-num">01</span>
+            <h3>Corner detection on real surfaces</h3>
+            <p>Uses multi-channel LAB &amp; HSV saturation alongside morphological shadow removal, bilateral auto-Canny, and collinear Hough line merging so white paper on light desks and packets on textured cloth lock accurately. Manual corner handles with a 2.2× loupe are always one tap away.</p>
+          </div>
+
+          <div class="index-row">
+            <span class="index-num">02</span>
+            <h3>Five camera modes, one shutter</h3>
+            <p>Switch straight in the viewfinder between <strong>Docs</strong> (steady auto-capture), <strong>ID Card</strong> (captures front and back onto one printable A4 page), <strong>Book</strong> (splits two-page spreads down the gutter), <strong>To text</strong>, and <strong>QR Code</strong>, with an optional 3×3 alignment grid.</p>
+          </div>
+
+          <div class="index-row">
+            <span class="index-num">03</span>
+            <h3>Offline PDF &amp; page desk</h3>
+            <p>Merge multiple documents, reduce file size with High / Balanced / Small compression presets and before-after MB readouts, stamp diagonal watermarks, draw &amp; place signatures, combine 2–6 photos into a collage, drag pages to reorder, or import existing PDFs to edit.</p>
+          </div>
+
+          <div class="index-row">
+            <span class="index-num">04</span>
+            <h3>On-device OCR &amp; optional sync</h3>
+            <p>ML Kit extracts Latin text locally for copying, sharing, and full-text search across titles, tags, and pages. Everything works without an account—or sign in to back up over Wi-Fi or 4G/5G to your own Firestore subtree and private Cloudflare R2 bucket.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="desk">
+      <div class="wrap split-desk">
+        <div class="desk-block">
+          <div class="block-head">
+            <div>
+              <h3>Signature pad</h3>
+              <p>Sign with mouse or touch, switch ink, and export a transparent PNG.</p>
+            </div>
+            <div class="ink-dots" role="group" aria-label="Ink color">
+              <button type="button" class="dot-btn is-active" data-ink="#111827" aria-label="Black ink" style="background:#111827"></button>
+              <button type="button" class="dot-btn" data-ink="#1d4ed8" aria-label="Blue ink" style="background:#1d4ed8"></button>
+              <button type="button" class="dot-btn" data-ink="#b91c1c" aria-label="Red ink" style="background:#b91c1c"></button>
+            </div>
+          </div>
+
+          <canvas id="sigCanvas" width="480" height="220" aria-label="Signature drawing pad"></canvas>
+
+          <div class="block-foot">
+            <button type="button" class="text-action" id="sigClearBtn">Clear</button>
+            <button type="button" class="text-action strong" id="sigDownloadBtn">Download PNG</button>
+          </div>
+        </div>
+
+        <div class="desk-block">
+          <div class="block-head">
+            <div>
+              <h3>Five built-in languages</h3>
+              <p>Switch app language in Settings without changing system locale, including RTL Urdu.</p>
+            </div>
+          </div>
+
+          <div class="seg-group lang-switch" role="group" aria-label="Language preview">
+            <button type="button" class="seg is-active" data-lang="en">English</button>
+            <button type="button" class="seg" data-lang="hi">हिन्दी</button>
+            <button type="button" class="seg" data-lang="mr">मराठी</button>
+            <button type="button" class="seg" data-lang="bn">বাংলা</button>
+            <button type="button" class="seg" data-lang="ur">اردو</button>
+          </div>
+
+          <div class="lang-box" id="langPreviewCard" dir="ltr">
+            <div class="lang-line"><span>Home</span><strong id="lpTagline">Scan, store, and find everything</strong></div>
+            <div class="lang-line"><span>Camera</span><strong id="lpHint">Page locked — hold steady</strong></div>
+            <div class="lang-line"><span>Modes</span><strong id="lpModes">Docs · ID Card · Book · To text · QR Code</strong></div>
+            <div class="lang-line"><span>PDF</span><strong id="lpTools">PDF Merge · Compression · Watermark · Signature</strong></div>
+            <div class="lang-line"><span>Profile</span><strong id="lpProfile">Local storage · Free up memory</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="wrap two-col">
+        <div>
+          <h2>Privacy without fine print</h2>
+          <p class="sub">Scanlee contains zero advertising SDKs, zero analytics libraries, and keeps <code>allowBackup="false"</code> on local files.</p>
+
+          <ul class="plain-list">
+            <li><strong>Local-first storage:</strong> JPEGs and PDFs stay inside app-private storage (<code>filesDir</code>). Uninstalling guest mode wipes everything locally.</li>
+            <li><strong>On-device OCR &amp; QR:</strong> Delivered via Google Play Services ML Kit so the APK stays compact while recognition runs on your phone.</li>
+            <li><strong>Private cloud backup (optional):</strong> Only enabled if you sign in. Firestore rules and the Cloudflare Worker enforce strict <code>users/{uid}</code> owner-only access.</li>
+            <li><strong>Full account deletion:</strong> Delete your Firebase account, Firestore subtree, and R2 files in one tap under Profile / Settings or via the deletion page.</li>
+          </ul>
+
+          <div class="text-links">
+            <a href="https://scanlee-api.rishabhraj926442.workers.dev/privacy-policy.html" target="_blank" rel="noopener">Privacy policy →</a>
+            <a href="https://scanlee-api.rishabhraj926442.workers.dev/account-deletion.html" target="_blank" rel="noopener">Account deletion →</a>
+          </div>
+        </div>
+
+        <div id="download" class="release-panel">
+          <div class="release-banner">
+            <img src="assets/feature-1024x500.png" alt="Scanlee graphic">
+          </div>
+          <h3>Install Scanlee v1.7.0</h3>
+          <p class="sub">Signed &amp; 16 KB aligned release APK (~32 MB). Starts downloading immediately in one click.</p>
+
+          <div class="hero-actions">
+            <a href="https://scanlee-api.rishabhraj926442.workers.dev/scanlee.apk" download="Scanlee-latest.apk" class="btn-solid">Download Scanlee-latest.apk</a>
+          </div>
+
+          <ol class="steps-list">
+            <li>Tap <strong>Download Scanlee-latest.apk</strong> — the signed APK downloads directly without visiting GitHub.</li>
+            <li>Open the downloaded <code>Scanlee-latest.apk</code> on Android 8.0+ (arm64-v8a) and tap <strong>Install</strong>.</li>
+            <li>Scan offline immediately, or sign in under <strong>Profile</strong> to restore your cloud library.</li>
+          </ol>
+
+          <div class="release-log">
+            <div><span>1.7.0</span> Figma Liquid Glass UI/UX across all 16 screens (Light + Dark), floating nav pill, bottom-sheet PDF export, 38 stroke vector icons</div>
+            <div><span>1.6.0</span> UI redesign, cohesive outline icons, Profile page, multi-channel LAB/HSV detection</div>
+            <div><span>1.5.3</span> Pull-before-push cloud restore &amp; sync diagnostics</div>
+            <div><span>1.5.0</span> ID Card, Merge, Compress, Watermark, Signature, Import PDF, QR</div>
+            <div><span>1.4.0</span> Auto-capture, multi-page add, notification progress</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Scanlee · v2026.12.20-1.7.0 · Built for Android</span>
+      <div class="footer-links">
+        <a href="https://github.com/The7324/Scanlee" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scanlee-api.rishabhraj926442.workers.dev/privacy-policy.html" target="_blank" rel="noopener">Privacy</a>
+        <a href="https://scanlee-api.rishabhraj926442.workers.dev/account-deletion.html" target="_blank" rel="noopener">Delete account</a>
+        <a href="mailto:rishavraj74883+scanlee@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
