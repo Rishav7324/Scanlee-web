@@ -199,6 +199,40 @@ html[data-theme="dark"] .btn-solid { color: #0b2421; }
   border-bottom: 1px solid var(--rule);
   padding-bottom: 2px;
 }
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.store-badges--compact {
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+
+.store-badge-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.store-badge-link:hover {
+  transform: translateY(-1px);
+  border-color: var(--teal);
+}
+
+.store-badge-link img {
+  height: 42px;
+  width: auto;
+  display: block;
+}
 .btn-link:hover { border-bottom-color: var(--ink); }
 
 .meta-line {
